@@ -175,10 +175,13 @@
 # [Ruby](https://github.com/opentracing/opentracing-ruby)
 ## Tracers
 * [lightstep-tracer-ruby](https://github.com/lightstep/lightstep-tracer-ruby) - LightStep
+* [zipkin-ruby-opentracing](https://github.com/salemove/zipkin-ruby-opentracing) - SaleMove
+* [jaeger-client-ruby](https://github.com/salemove/jaeger-client-ruby) - SaleMove
 ## Instrumentation
 * [ruby-faraday-tracer](https://github.com/opentracing-contrib/ruby-faraday-tracer) - Faraday
 * [ruby-rack-tracer](https://github.com/opentracing-contrib/ruby-rack-tracer) - Rack
 * [ruby-sensor](https://github.com/instana/ruby-sensor) - Instana
+* [ruby-activerecord](https://github.com/salemove/ruby-activerecord-opentracing) - SaleMove
 ## Other Projects
 
 # Swift
